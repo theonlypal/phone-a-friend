@@ -1,0 +1,21 @@
+{
+  "name": "phone-a-friend",
+  "description": "Universal AI access - call Gemini, Claude, or any AI from within Claude Code without leaving the UX. Phone a friend when you need a second opinion!",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rayan Pal",
+    "url": "https://rayanpal.tech"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theonlypal/phone-a-friend"
+  },
+  "keywords": [
+    "ai",
+    "multi-ai",
+    "gemini",
+    "collaboration",
+    "universal-access"
+  ],
+  "license": "MIT"
+}
